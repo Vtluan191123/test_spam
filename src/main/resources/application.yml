@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: test_spam_warehouse
+
+server:
+  port: 8888
