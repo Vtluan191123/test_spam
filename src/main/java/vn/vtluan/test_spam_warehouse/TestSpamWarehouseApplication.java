@@ -28,6 +28,7 @@ public class TestSpamWarehouseApplication {
 
         for (  int i = 0; i < 20; i++) {
             testSpamService.testSpamGlobal();
+            testSpamService.testSpamGlobal1();
         }
     }
 

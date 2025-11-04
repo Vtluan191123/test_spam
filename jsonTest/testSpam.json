@@ -1,0 +1,38 @@
+{
+  "quantity": 10,
+  "amount": 0,
+  "discountAmount": 0,
+  "costAmount": 0,
+  "totalAmount": 0,
+  "date": "2025-11-03 16:16:14",
+  "warehouseId": 747,
+  "paymentMethod": "TM/CK",
+  "customerId": 2173,
+  "customerName": "Khách lẻ heheh",
+  "type": 2,
+  "typeDesc": "Xuất kho",
+  "detail": [
+    {
+      "productId": 422994,
+      "position": 1,
+      "productName": "testSpam",
+      "productCode": "SP1560",
+      "productProductUnitId": 375601,
+      "isPrimary": false,
+      "unitId": 241412,
+      "unitName": "Bao",
+      "quantity": 10,
+      "unitPrice": 0,
+      "amount": 0,
+      "totalAmount": 0,
+      "useBatch": 0,
+      "listBatch": null,
+      "batchId": null,
+      "inventoryTracking": true,
+      "warehouseId": 747,
+      "discountAmount": 0,
+      "costAmount": 0
+    }
+  ],
+  "comId": 1649
+}
