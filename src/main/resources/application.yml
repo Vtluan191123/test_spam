@@ -1,6 +1,10 @@
 spring:
   application:
     name: test_spam_warehouse
+  profiles:
+    active: dev
 
 server:
   port: 8888
+
+

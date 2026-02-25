@@ -4,23 +4,23 @@
   "discountAmount": 0,
   "costAmount": 0,
   "totalAmount": 0,
-  "date": "2025-11-04 17:35:19",
-  "warehouseId": 7656,
+  "date": "2025-11-04 22:53:00",
+  "warehouseId": 819,
   "paymentMethod": "TM/CK",
-  "customerId": 70727,
+  "customerId": 2776,
   "customerName": "Khách lẻ",
   "type": 2,
   "typeDesc": "Xuất kho",
   "detail": [
     {
-      "productId": 423292,
+      "productId": 423291,
       "position": 1,
       "productName": "testSpam",
-      "productCode": "SP7",
-      "productProductUnitId": 375918,
-      "isPrimary": false,
-      "unitId": 296916,
-      "unitName": "Chiếc",
+      "productCode": "SP444",
+      "productProductUnitId": 375917,
+      "isPrimary": true,
+      "unitId": null,
+      "unitName": null,
       "quantity": 10,
       "unitPrice": 0,
       "amount": 0,
@@ -29,12 +29,10 @@
       "listBatch": null,
       "batchId": null,
       "inventoryTracking": true,
-      "warehouseId": 7656,
+      "warehouseId": 819,
       "discountAmount": 0,
       "costAmount": 0
     }
   ],
-  "paidAmount": 0,
-  "debt": 0,
-  "comId": 7803
+  "comId": 1984
 }

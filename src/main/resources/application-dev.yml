@@ -1,0 +1,23 @@
+
+
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: admin
+    password: admin123
+
+management:
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+
+livekit:
+  live_url: wss://voicevtluan-9uwd60dy.livekit.cloud
+  api-key: APIuvfXM4LH8zC5
+  api-secret: SKKz9mAkO1kgjcG5wTqyctBOZgUuwyZo1mkOhlJLGdO
