@@ -1,10 +1,10 @@
 {
-  "quantity": 10,
+  "quantity": 1,
   "amount": 0,
   "discountAmount": 0,
   "costAmount": 0,
   "totalAmount": 0,
-  "date": "2025-11-03 16:16:14",
+  "date": "2025-11-07 10:24:19",
   "warehouseId": 747,
   "paymentMethod": "TM/CK",
   "customerId": 2173,
@@ -13,15 +13,15 @@
   "typeDesc": "Xuất kho",
   "detail": [
     {
-      "productId": 422994,
+      "productId": 10559,
       "position": 1,
-      "productName": "testSpam",
-      "productCode": "SP1560",
-      "productProductUnitId": 375601,
-      "isPrimary": false,
-      "unitId": 241412,
-      "unitName": "Bao",
-      "quantity": 10,
+      "productName": "Chong chóng tree-to",
+      "productCode": "SP2",
+      "productProductUnitId": 2279,
+      "isPrimary": true,
+      "unitId": 47190,
+      "unitName": "ke",
+      "quantity": 1,
       "unitPrice": 0,
       "amount": 0,
       "totalAmount": 0,
@@ -34,5 +34,7 @@
       "costAmount": 0
     }
   ],
+  "paidAmount": 0,
+  "debt": 0,
   "comId": 1649
 }
