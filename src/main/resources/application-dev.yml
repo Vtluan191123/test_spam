@@ -1,12 +1,3 @@
-
-
-spring:
-  rabbitmq:
-    host: localhost
-    port: 5672
-    username: admin
-    password: admin123
-
 management:
   endpoint:
     health:

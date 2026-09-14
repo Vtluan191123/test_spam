@@ -1,0 +1,8 @@
+package vn.vtluan.test_spam_warehouse.design_pattern.behavioral.chain_of_responsibility;
+
+public class Level1Handler extends SupportHandler {
+    @Override
+    protected boolean canHandle(int level) {
+        return level <= 1;
+    }
+}
